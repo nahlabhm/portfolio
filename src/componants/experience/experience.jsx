@@ -1,11 +1,11 @@
-import { EXPERIENCE } from '../../utils/data'
+import { EXPERIENCE, EDUCATION } from '../../utils/data'
 import './Experience.css'
 import React, { useRef } from 'react'
 import ExperienceCard from './ExperienceCard/ExperienceCard'
 import Slider from "react-slick";
 
 
-const Experience = () => {
+const Experience = ({ id = 'experience', heading = 'Experience', items = EXPERIENCE }) => {
   const sliderRef = useRef();
   const settings = {
       dots: true,
@@ -25,12 +25,12 @@ const Experience = () => {
       ],
     };
   return (
-    <section className='experience-container' id='experience'>
-    <h5>Experience</h5>
+    <section className='experience-container' id={id}>
+    <h5>{heading}</h5>
     <div className='experience-content'>
    <Slider 
      ref={sliderRef} {...settings}>
-    {EXPERIENCE.map((item) => (
+    {items.map((item) => (
         <ExperienceCard key= {item.title} details={item} />
     ))}
     </Slider>
@@ -47,6 +47,10 @@ const Experience = () => {
   
   )
 }
+
+export const Education = () => (
+  <Experience id='education' heading='Education & Certifications' items={EDUCATION} />
+)
 
 export default Experience
 

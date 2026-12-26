@@ -1,6 +1,6 @@
 .skills-container {
     position: relative;
-    height: 100vh;
+    min-height: 100vh;
     margin-top: 5rem;
     margin-bottom: 16rem;
 }

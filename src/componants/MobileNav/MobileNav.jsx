@@ -20,6 +20,9 @@ const MobileNav = ({isOpen, toggleMenu}) => {
             <li>
               <a href="#project" className="menu-item">Project</a>
             </li>
+            <li>
+              <a href="#education" className="menu-item">Education</a>
+            </li>
         
           </ul>
 

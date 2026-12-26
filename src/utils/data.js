@@ -1,3 +1,13 @@
+import odooIcon from '../assets/odoo.svg';
+import pythonIcon from '../assets/python.svg';
+import xmlIcon from '../assets/xml.svg';
+import phpIcon from '../assets/php.svg';
+import mysqlIcon from '../assets/icons8-mysql.svg';
+import wordpressIcon from '../assets/wordpress.svg';
+import reactIcon from '../assets/react-2.svg';
+import htmlIcon from '../assets/html-1.svg';
+import cssIcon from '../assets/css-3.svg';
+import jsIcon from '../assets/javascript-1.svg';
 import flutterIcon from '../assets/flutter.svg';
 import nodejsIcon from '../assets/nodejs-3.svg';
 import expressjsIcon from '../assets/icons8-express-js.svg';
@@ -7,67 +17,102 @@ import bootstrapIcon from '../assets/bootstrap-5-1.svg';
 import djangoIcon from '../assets/django-community.svg';
 import sqliteIcon from '../assets/sqlite.svg';
 import symfonyIcon from '../assets/symfony.svg';
-import mysqlIcon from '../assets/sqlite.svg';
 
 export const EXPERIENCE = [
-
     {
-        title: "Mobile Developer Intern |DOT IT",
-        date: "2022-2023 4months",
-        responsibilities : [
-            "Developing a white-label mobile e-commerce application",
-             "Design and implement user-friendly interfaces for customers, employees, and administrators.",
-             "Develop secure login and registration functionality for customers and administrators.",
-             "Create a system for adding, editing, and deleting products with details such as name, description, price, and images.",
-             "Enable search and filter options to help users find products efficiently.",
+        title: "Odoo Developer / Technical Support Assistant | TTS",
+        date: "June 2026 - Present · Menzel Harb, Tunisia",
+        responsibilities: [
+            "Technical support and assistance for internal teams and business users at TTS Tunisia and its Belgian subsidiary.",
+            "Develop, maintain and migrate Odoo modules and customisations (v13, 16, 18, 19, 20) using Python and XML.",
+            "Train teams on ERP solutions and mentor software developers according to project needs.",
         ],
-        skills: [
-        
-            flutterIcon ,
-            nodejsIcon ,
-            expressjsIcon,
-            mongodbIcon,
-            jwtIcon
-
-          ]
+        skills: [odooIcon, pythonIcon, xmlIcon],
     },
     {
-        title: "Web Developer Intern |ANIWEL SOFT ",
-        date: "2021-2022 1month",
-        responsibilities : [
-            "This project aims to develop a web application focused on Document Management System (DMS), a digital solution aimed at optimizing and leveraging documents within a company.",
-             "Design an intuitive and user-friendly interface for both administrators and regular users.",
-             "Create distinct sections for document upload, search, and retrieval  .",
-             "Enable users to send documents to the application via email. ",
-             "Display search results in an organized manner."
+        title: "Web & Odoo ERP Developer | ALLFASHION",
+        date: "May 2025 - 15 June 2026 · Tunisia",
+        responsibilities: [
+            "Developed and customised Odoo ERP modules (v18, 16, 13) using Python and XML.",
+            "Mapped company business processes to Odoo functionalities and resolved production issues.",
+            "Delivered technical support at TTS in Menzel Harb, including team training and developer mentoring.",
         ],
-        skills: [
-        
-            bootstrapIcon ,
-            djangoIcon ,
-            sqliteIcon,
-            jwtIcon
-
-          ]
+        skills: [odooIcon, pythonIcon, xmlIcon],
     },
     {
-        title: "Web Developer Intern |HUTCHINSON",
-        date: "2018-2019 4months",
-        responsibilities : [
-            " development of a web application dedicated to managing IT equipment",
-             "Administrators have the ability to View, add, modify, and delete hardware items in the inventory",
-             "Admins can add, edit, and remove employees. ",
-             "Monitor reported hardware issues, assign technicians, and update the status of reported issues.",
-             "Technicians can Review hardware issues assigned to them and Update the status of assigned hardware issues. ",
-             "employees can easily Report hardware issues. ",
+        title: "Web Developer | CIMEDIA",
+        date: "May 2024 - April 2025 · Tunis",
+        responsibilities: [
+            "Built complex e-commerce solutions on the CS-Cart platform.",
+            "Created modern, responsive user interfaces with React.js, HTML5, CSS3, JavaScript and WordPress.",
+            "Optimised performance and user experience of client-facing websites.",
         ],
-        skills: [
-        
-            bootstrapIcon ,
-            symfonyIcon ,
-            mysqlIcon,
-            jwtIcon
+        skills: [reactIcon, htmlIcon, cssIcon, jsIcon, wordpressIcon],
+    },
+    {
+        title: "Web Developer | LABIT",
+        date: "2024 - 2025 (3 months) · Sousse",
+        responsibilities: [
+            "Developed and optimised responsive websites ensuring cross-device compatibility.",
+        ],
+        skills: [phpIcon, mysqlIcon, wordpressIcon, jsIcon],
+    },
+    {
+        title: "Mobile Developer Intern | DOT IT",
+        date: "2023 - 2024 (4 months) · Sousse",
+        responsibilities: [
+            "Final-year project: designed and developed a white-label e-commerce mobile application.",
+        ],
+        skills: [flutterIcon, nodejsIcon, expressjsIcon, mongodbIcon, jwtIcon],
+    },
+    {
+        title: "Web Developer Intern | ANIWELSOFT",
+        date: "July 2022 - August 2022 · Monastir",
+        responsibilities: [
+            "Developed an Electronic Document Management (EDM) application.",
+        ],
+        skills: [djangoIcon, sqliteIcon, bootstrapIcon],
+    },
+    {
+        title: "Web Developer Intern | HUTCHINSON",
+        date: "2018 - 2019 (4 months) · Sousse",
+        responsibilities: [
+            "Final-year project: developed a web application for IT asset management to improve equipment traceability.",
+        ],
+        skills: [symfonyIcon, phpIcon],
+    },
+    {
+        title: "Networking Intern | TUNISIE TÉLÉCOM",
+        date: "August 2018 (1 month) · Monastir",
+        responsibilities: [
+            "Installation, configuration and troubleshooting of networks and routers.",
+        ],
+        skills: [],
+    },
+];
 
-          ]
+export const EDUCATION = [
+    {
+        title: "Engineering Degree in Computer Science",
+        date: "2021 - 2023",
+        responsibilities: ["École Polytechnique de Sousse, Tunisia"],
+    },
+    {
+        title: "Degree in Computer Networks",
+        date: "2018 - 2019",
+        responsibilities: ["ISITCOM Hammam Sousse, Tunisia"],
+    },
+    {
+        title: "High School Diploma in Computer Science",
+        date: "2014 - 2015",
+        responsibilities: ["Lycée Sahline, Monastir, Tunisia"],
+    },
+    {
+        title: "Certifications",
+        date: "CCNA · DevOps",
+        responsibilities: [
+            "CCNA Routing and Switching: Introduction to Networks & Routing Essentials",
+            "DevOps Certification: Docker, GitHub, CI/CD, Terraform",
+        ],
     },
 ];

@@ -51,3 +51,9 @@
     transition: all 0.3s ease-in-out;
 }
 
+
+
+.skill-divider {
+    border-bottom: 1px solid #382e68;
+    margin: 0.8rem 0;
+}
